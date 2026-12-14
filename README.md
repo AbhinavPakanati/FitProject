@@ -10,7 +10,7 @@ A two-person academic project at Mahindra University.
 | Member | Roll number |
 
 | Abhinav Pakanati | SE24UCSE129|
-| Teammate name | SE24UCSE076|
+| Neshna Amaram | SE24UCSE076|
 
 
 
